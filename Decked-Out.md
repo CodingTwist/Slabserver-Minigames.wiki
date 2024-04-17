@@ -13,6 +13,7 @@
 |LuckPerms| Permission system, mostly for the colors|
 |MythicDungeons|The main plugin. This allows a instance of a world to be created. Then its managed and deleted once all players have left Same thing I used for the April fools for vault hunters|
 |NoStealingBook| Custom plugin to just cancel taking a book from lectern without permission|
+|TAB|Handles showing what dungeon the player is in, in tab |
 |WorldGuard|Handles all the grief protection, for the main world|
 
 ## Dependency Plugins / APIs (other plugins need these to work)
