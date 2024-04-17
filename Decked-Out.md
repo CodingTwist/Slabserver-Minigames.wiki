@@ -12,7 +12,7 @@
 |LPC (LuckPerms Chat)|Simple chat plugin to give chat colors from luckperms|
 |LuckPerms| Permission system, mostly for the colors|
 |MythicDungeons|The main plugin. This allows a instance of a world to be created. Then its managed and deleted once all players have left Same thing I used for the April fools for vault hunters|
-|NoStealingBook| Custom plugin to just cancel taking a book from lectern without permission|
+|NoStealingBook*| Custom plugin to just cancel taking a book from lectern without permission|
 |TAB|Handles showing what dungeon the player is in, in tab |
 |WorldGuard|Handles all the grief protection, for the main world|
 
@@ -22,6 +22,9 @@
 | PlaceholderAPI| |
 | ProtocolLib | Needed for MythicDungeons|
 | worldedit | Needed for worldguard
+
+
+`* Written by Slabbers!`
  
 # Technical changes
 
