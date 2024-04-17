@@ -32,7 +32,7 @@
 Disabled nether and end.
 
 ## Compasses
-I had to deal with the NBT data for the compass, The world changes every time they game is cloned. (overworld != deckedout_1). The compasses must set to the correct world to work.
+I had to deal with the NBT data for the compass, The world changes every time they game is cloned. (overworld != deckedout_1). The compasses must be set to the correct world to work.
 Firstly I tried using commands but this got harder in multiplayer, since you can't modify the player directly. So I wrote a very simple plugin to listen to pick up and drop and convert it.
 
 ## Respawning
