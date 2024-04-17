@@ -1,31 +1,33 @@
 # Plugins
 ## Server Infrastructure & Gameplay
+
 | Plugin | Description |
 |--------|-------------|
-|AxShulkers|Allows shulkers to opened without placing|
-|Citizens|Used to create the NCPs in the lobby|
-|CompassSwitcher*|Custom plugin to switch the world NBT of the compass. To "overworld" when dropped and the players dimension when picked up. So all the filters work|
-|DecentHolograms|Creates floating text around the lobby|
-|EssentialsX| Utility plugin to do the kits, spawn join message |
-|EssentialsXSpawn|Addon for EssentialsX|
-|InventoryRollbackPlus|Takes backups of the inventory so if a box is left in the world it can be restored|
-|LPC (LuckPerms Chat)|Simple chat plugin to give chat colors from luckperms|
-|LuckPerms| Permission system, mostly for the colors|
-|MythicDungeons|The main plugin. This allows a instance of a world to be created. Then its managed and deleted once all players have left. Same thing I used for the April fools for vault hunters|
-|NoStealingBook*| Custom plugin to just cancel taking a book from lectern without permission|
-|TAB|Handles showing what dungeon the player is in, in tab |
-|WorldGuard|Handles all the grief protection, for the main world|
+|[AxShulkers](https://www.spigotmc.org/resources/axshulkers-open-your-shulkers-anywhere.112178/)|Allows shulkers to be opened without placing|
+| [ Citizens](https://www.spigotmc.org/resources/citizens.13811/)|Used to create the NPCs in the lobby|
+|CompassSwitcher*|Custom plugin to switch the world NBT of the compass. To "overworld" when dropped and the player's dimension when picked up. So all the filters work|
+|[DecentHolograms](https://www.spigotmc.org/resources/decentholograms-1-8-1-20-4-papi-support-no-dependencies.96927/)|Creates floating text around the lobby|
+|[EssentialsX](https://essentialsx.net/)|Utility plugin to handle kits, spawn join message, etc.|
+|[EssentialsXSpawn](https://essentialsx.net/)|Addon for EssentialsX|
+|[InventoryRollbackPlus](https://www.spigotmc.org/resources/inventory-rollback-plus-1-8-1-20-x.85811/)|Takes backups of the inventory so if a box is left in the world it can be restored|
+|[LPC (LuckPerms Chat)](https://www.spigotmc.org/resources/lpc-chat-formatter-1-7-10-1-20.68965/)|Simple chat plugin to give chat colors from LuckPerms|
+|[LuckPerms](https://luckperms.net/)|Permission system, mostly for the colors|
+|[MythicDungeons](https://www.spigotmc.org/resources/mythicdungeons.102699/)|The main plugin. This allows an instance of a world to be created. Then it's managed and deleted once all players have left. Same thing I used for the April fools for vault hunters|
+|NoStealingBook*|Custom plugin to just cancel taking a book from lectern without permission|
+|[TAB](https://www.spigotmc.org/resources/tab-1-5-1-20-4.57806/)|Handles showing what dungeon the player is in, in tab|
+|[WorldGuard](https://dev.bukkit.org/projects/worldguard)|Handles all the grief protection for the main world|
+
 
 ## Dependency Plugins / APIs (other plugins need these to work)
 | Plugin | Description |
 | -----------|---------
-| PlaceholderAPI| |
-| ProtocolLib | Needed for MythicDungeons|
-| worldedit | Needed for worldguard
+| [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)| |
+| [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) | Needed for MythicDungeons|
+| [WorldEdit](https://dev.bukkit.org/projects/worldedit) | Needed for worldguard
 
 
-`* Written by Slabbers!`
- 
+`*` Written by _Twist_!
+
 # Technical changes
 
 ## Server changes
