@@ -38,7 +38,7 @@ I had to deal with the NBT data for the compass, The world changes every time th
 Firstly I tried using commands but this got harder in multiplayer, since you can't modify the player directly. So I wrote a very simple plugin to listen to pick up and drop and convert it.
 
 ## Respawning
-The respawn mechanic in MythicDungeons isn't like how deckedout works. It uses a checkpoint system, where every player goes to the same point. This breaks CoOp so I made a commandblock watching for a death that tps the user into the respawn point for the team they joined when they entered the dungeons. (This means you don't actually need to sleep in the bed)
+The respawn mechanic in MythicDungeons isn't like how deckedout works. It uses a checkpoint system, where every player goes to the same point. This breaks CoOp so I made a commandblock watching for a death that tps the user into the respawn point for the team they joined when they entered the dungeon. (This means you don't actually need to sleep in the bed)
 
 ## Book stealing
 MythicDungeons didn't give a option to disable taking books from a lecterns, but you can't return them and you can soft lock the tutorial. So was just a simple plugin to cancel the event for those without the permission globally.   
