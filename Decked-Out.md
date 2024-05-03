@@ -7,8 +7,8 @@
 |[MythicDungeons](https://www.spigotmc.org/resources/mythicdungeons.102699/)|The main plugin. This allows an instance of a world to be created. Then it's managed and deleted once all players have left. Same thing I used for the April fools for vault hunters|
 |[WorldGuard](https://dev.bukkit.org/projects/worldguard)|Handles all the grief protection for the main world|
 |CompassSwitcher*|Custom plugin to switch the world NBT of the compass. To "overworld" when dropped and the player's dimension when picked up. So all the filters work|
-|[PlotSquared]|This allows users to always be able to claim a board. Since the ones in the lobby are limited and unprotected.|
-|[ConditionalEvents]|This plugin give a easy way to make events without needing to write plugins|
+|[PlotSquared](https://www.spigotmc.org/resources/plotsquared-v7.77506/)|This allows users to always be able to claim a board. Since the ones in the lobby are limited and unprotected.|
+|[ConditionalEvents](https://www.spigotmc.org/resources/conditionalevents-custom-actions-for-specific-events-1-8-1-20-6.82271/)|This plugin give a easy way to make events without needing to write plugins|
 
 
 ### Cosmetic
@@ -18,8 +18,8 @@
 | [ Citizens](https://www.spigotmc.org/resources/citizens.13811/)|Used to create the NPCs in the lobby|
 |[TAB](https://www.spigotmc.org/resources/tab-1-5-1-20-4.57806/)|Handles showing what dungeon the player is in, in tab|
 |[DecentHolograms](https://www.spigotmc.org/resources/decentholograms-1-8-1-20-4-papi-support-no-dependencies.96927/)|Creates floating text around the lobby, like the leaderboards|
-|[EpicRename]|Allows users to rename shulkerboxes|
-|[AjLeaderboards]|Will create leaderboards using values in PlaceHolderAPI and allowing them to queried using PlaceHolderAPI again|
+|[EpicRename](https://www.spigotmc.org/resources/epicrename.4341/)|Allows users to rename shulkerboxes|
+|[AjLeaderboards](https://www.spigotmc.org/resources/ajleaderboards.85548/)|Will create leaderboards using values in PlaceHolderAPI and allowing them to queried using PlaceHolderAPI again|
 
 
 ### Utility 
