@@ -1,5 +1,5 @@
 # Multiverse server
-Also known as the decked out: crossover server
+Also known as the decked out: Crossover Server
 ## Why
 This server was made to combat the singleplayer issue decked out suffers from. You need to wait for a player to finish there run in as well as the 5 minute wait. 
 > [!NOTE]  
