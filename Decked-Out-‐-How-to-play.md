@@ -39,7 +39,7 @@ Lastly, your Shulker Deck will contain the reusable cards you use to gain specia
 
 10. On your right will be three artifacts. Artifacts come in 3 rarities: Common, Uncommon, and Rare. Artifacts are also part of 1 of 18 sets. For example: Dragon Set - Common.
 
-# MECHANICS
+# Mechanics
 
 ## Artifacts
 Your board can only hold up to 9 artifacts at any time, but you can always get more artifacts after the board is full by completing more runs. 
