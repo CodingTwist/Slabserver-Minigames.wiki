@@ -3,7 +3,7 @@ Decked Out is a dungeon-crawling, artifact collecting, highly replayable game in
 ## Objective
 The goal of Decked Out is to collect sets of artifacts to gain points! You collect artifacts by successfully completing dungeon runs and trading with other players.
 ## Getting Started
-Claim an empty scoreboard in the main hallways. This is where you will store your artifacts and Shulker Deck. 
+Claim an empty plot using `/plot auto`. This is where you will store your artifacts and Shulker Deck. 
 
 Your artifacts will be displayed on the 3x3 of item frames. You may only have up to 9 artifacts at a time. 
 > [!IMPORTANT]  
