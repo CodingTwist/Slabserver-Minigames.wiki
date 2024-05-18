@@ -1,7 +1,37 @@
-# **HOW TO PLAY**
-Decked Out is a dungeon-crawling, artifact collecting, highly replayable game inspired by TangoTek's Decked Out on Hermitcraft! 
+# Multiverse server
+Also known as the decked out: crossover server
+## Why
+This server was made to combat the singleplayer issue decked out suffers from. You need to wait for a player to finish there run in as well as the 5 minute wait. 
+> [!NOTE]  
+> Everything after you enter the instance is vanilla and exactly how the game plays in survival mode. Command blocks just allow some quirks to work with the plugins
+
+## How to play the server
+The server is mostly the same as survival just command assisted except the plotworld.
+
+### Claiming board
+* To claim a board you can run `/plot auto` then `/kit board` for the items.
+* To travel back to your plot you can do `/plot home` 
+* To travel to someone elses plot you can do `/plot visit (playername)`
+
+You can run `/spawn` to return to spawn
+
+### Playing the game
+You can either click the vex or the alley or run `/deckedout` or `/tutorial` to enter the dungeon or tutorial.
+
+> [!NOTE]  
+> You must have done the tutorial to play decked out
+
+To leave both there will be a labeled button to click to leave.
+
+
+
+
+
+# **How to play**
+Decked Out is a dungeon-crawling, artifact collecting, highly re-playable game inspired by TangoTek's Decked Out on Hermitcraft! 
 ## Objective
 The goal of Decked Out is to collect sets of artifacts to gain points! You collect artifacts by successfully completing dungeon runs and trading with other players.
+
 ## Getting Started
 Claim an empty plot using `/plot auto`. This is where you will store your artifacts and Shulker Deck. 
 
@@ -16,7 +46,7 @@ The barrel above your artifact display contains your Shulker Deck. This shulker 
 Lastly, your Shulker Deck will contain the reusable cards you use to gain special bonuses for your dungeon runs! You will gain cards as you complete dungeon runs. Before starting a run, make sure up to three desired cards are placed in the first slots of your Shulker Deck, and your Player Pass is placed anywhere after these cards. If you have three of the same card stacked, it will use all three. 
 
 > [!CAUTION] 
-> Make sure your inventory is empty of all non-Decked Out items and you’re wearing no armor. 
+> Make sure your inventory is empty of all non-Decked Out items and you’re wearing no armor.
 
 ## How to Play
 1. Place a dungeon key in the barrel.
