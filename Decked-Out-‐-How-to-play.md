@@ -1,7 +1,7 @@
 # Multiverse server
 Also known as the Decked Out: Crossover Server
 ## Why
-This server was made to combat the singleplayer issue decked out suffers from. You need to wait for a player to finish there run in as well as the 5 minute wait. 
+This server was made to combat the singleplayer issue Decked Out suffers from. You need to wait for a player to finish there run in as well as the 5 minute wait. 
 > [!NOTE]  
 > Everything after you enter the instance is vanilla and exactly how the game plays in survival mode. Command blocks just allow some quirks to work with the plugins
 
@@ -19,12 +19,9 @@ You can run `/spawn` to return to spawn
 You can either click the vex or the alley or run `/deckedout` or `/tutorial` to enter the dungeon or tutorial.
 
 > [!NOTE]  
-> You must have done the tutorial to play decked out
+> You must have done the tutorial to play Decked Out
 
 To leave both there will be a labeled button to click to leave.
-
-
-
 
 
 # **How to play**
