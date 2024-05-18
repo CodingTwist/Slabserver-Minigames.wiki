@@ -1,0 +1,1 @@
+# [DECKED OUT](https://github.com/CodingTwist/Slabserver-Minigames/wiki/Decked-Out)
