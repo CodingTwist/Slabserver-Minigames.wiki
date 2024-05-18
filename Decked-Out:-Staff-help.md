@@ -19,6 +19,11 @@ I added moderation to the admin role. You can ban, mute, invsee, gamemode, tp, a
 ## Plotworld
 I don't think I made it clear players need to run `/kit board` for the items for the board. This might cause confusion. 
 
+## Fixing Decked Out
+### CO-OP person walked through wrong door
+Simply switch into spectator mode tp the the players affected and walk through the open door to stop the game. 
+
+
 ## Notes
 * If a player leaves the dungeon they have 5 minutes to login before the world is deleted.
 * Server can handle ~30 players with 10 tutorials and 6-7 decked outs running at once, the server wasn't happy at this tho ~45MSPT.
