@@ -22,6 +22,7 @@ I don't think I made it clear players need to run `/kit board` for the items for
 ## Fixing Decked Out
 ### CO-OP person walked through wrong door
 Simply switch into spectator mode tp the the players affected and walk through the open door to stop the game. 
+OR get the player who left from the wrong door to run `/stuck` to put them at the correct bed to stop the game.
 
 
 ## Notes
