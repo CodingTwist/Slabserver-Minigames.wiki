@@ -18,14 +18,24 @@ You can run `/spawn` to return to spawn.
 ### Playing the game
 You can either click the vex or the alley to run `/deckedout` or `/tutorial` to enter the dungeon or the tutorial.
 
-#### Co-Op
-You can play Co-Op by creating a party with the `/party invite (playername)` command. Co-Op is limited to two players, and both have to click the vex to ender the dungeon instance. To leave a party, use the `/party leave` command.
-
 > [!NOTE]  
 > You must have done the tutorial to play Decked Out.
 
+#### Co-Op
+You can play Co-Op by creating a party with the `/party invite (playername)` command. Co-Op is limited to two players, and both have to click the vex to ender the dungeon instance. To leave a party, use the `/party leave` command.
+
+> [!WARNING]  
+> You must have the CO-OP card for the dungeon to work as CO-OP.
+ 
 To leave both the dungeon and the tutorial, there will be a labeled button you click to exit.
 
+#### Stuck?
+You can always do `/stuck` if you're softlocked. This will be helpful for fixing CO-OP if you went through the wrong door.
+
+If you are REALLY stuck and `/stuck` isn't working. You can do `/leave` this will void your box however staff can roll it back.
+
+> [!CAUTION]
+> Running `/stuck` will kill you.
 
 # **How to play**
 Decked Out is a dungeon-crawling, artifact collecting, highly re-playable game inspired by TangoTek's Decked Out on Hermitcraft! 
