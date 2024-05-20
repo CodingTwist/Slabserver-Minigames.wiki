@@ -20,9 +20,16 @@ I added moderation to the admin role. You can ban, mute, invsee, gamemode, tp, a
 I don't think I made it clear players need to run `/kit board` for the items for the board. This might cause confusion. 
 
 ## Fixing Decked Out
+
 ### CO-OP person walked through wrong door
 Simply switch into spectator mode tp the the players affected and walk through the open door to stop the game. 
 OR get the player who left from the wrong door to run `/stuck` to put them at the correct bed to stop the game.
+
+### Catch all
+If for what ever reason the dungeon breaks and you can't get your box, The force reset button can be used to trigger the game to stop. Grab your box and leave. 
+> [!WARNING]
+> This should only be used if you think the dungeon has broke. Please try and tell us if you had to use it and why.
+
 
 
 ## Notes
